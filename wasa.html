@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio</title>
+<style>
+body{margin:0;font-family:Arial;background:#f4f4f4}header{position:sticky;top:0;background:#222;color:#fff;padding:15px;display:flex;justify-content:space-between}nav a{color:#fff;text-decoration:none;margin:0 10px}nav a:hover{color:#0bf}
+.slider{overflow:hidden;height:420px}.slides{display:flex;width:300%;animation:s 12s infinite}.slides img{width:100vw;height:420px;object-fit:cover}
+@keyframes s{0%,30%{transform:translateX(0)}35%,65%{transform:translateX(-100vw)}70%,100%{transform:translateX(-200vw)}}
+section{padding:40px}h2{text-align:center}.cards{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}.card{background:#fff;width:300px;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px #999}.card img{width:100%;height:180px;object-fit:cover}.card div{padding:15px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.gallery img{width:100%;height:180px;object-fit:cover}
+video{width:80%;display:block;margin:auto}footer{background:#222;color:#fff;padding:20px;text-align:center}
+</style></head><body>
+<header><h2>Mi Portafolio</h2><nav><a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#galeria">Galería</a><a href="#video">Video</a><a href="#contacto">Contacto</a></nav></header>
+<section id="inicio" class="slider"><div class="slides">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600">
+</div></section>
+<section id="proyectos"><h2>Proyectos</h2><div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800"><div><h3>Sitio Web</h3><p>Proyecto HTML y CSS.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800"><div><h3>Diseño</h3><p>Publicidad para redes.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800"><div><h3>Aplicación</h3><p>Desarrollo de software.</p></div></div>
+</div></section>
+<section id="galeria"><h2>Galería</h2><div class="gallery">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800">
+</div></section>
+<section id="video"><h2>Video</h2><video controls><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video></section>
+<section id="contacto"><h2>Contacto</h2><form><input placeholder="Nombre"><br><br><input placeholder="Correo"><br><br><textarea placeholder="Mensaje"></textarea><br><br><button>Enviar</button></form></section>
+<footer><p>©2026 Mi Portafolio | Facebook | Instagram | GitHub | LinkedIn | contacto@correo.com</p></footer>
+</body></html>
